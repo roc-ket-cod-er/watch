@@ -1,0 +1,3 @@
+## Please briefly introduce the project idea (MAX 3000 characters)
+
+AirWatch is an open source smart watch featuring an extensive suite of exotic sensors, featuring even a 64 zone time of flight (TOF) sensor capable of ranging up to a distance of 400cm away. Equipped with a compact 2.1-inch (320×240) MIP display, it delivers 64-color visuals at an ultra-efficient 18Hz refresh rate. It has a nominal power draw of 15µA with a static display, resulting in a projected battery life exceeding one year in ultra low power mode.
